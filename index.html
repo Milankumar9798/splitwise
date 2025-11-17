@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Splitter Pro - Realistic</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="app-container" class="container">
+    <h1>Expense Splitter Pro</h1>
+
+    <div id="login-screen" class="card" style="grid-column: 1 / -1; max-width: 400px; margin: 20px auto; text-align: center;">
+        <h2>Login Simulation</h2>
+        <input type="text" id="username" placeholder="Enter Username (e.g., Mayank)">
+        <button onclick="handleLogin()" style="background-color: #007bff;">Log In</button>
+        <p style="margin-top: 10px; color: #dc3545;" id="login-message"></p>
+    </div>
+
+    <div id="main-app" style="display:none; grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; gap: 30px;">
+        <section id="inputs">
+            <h2 id="welcome-message"></h2>
+            <h3>Add Member</h3>
+            <input type="text" id="new-member-name" placeholder="Enter name">
+            <button onclick="addMember()">Add Member</button>
+            <ul id="member-list" class="member-list"></ul>
+            
+            <hr style="margin: 20px 0;">
+            
+            <h3>Record Expense</h3>
+            <input type="text" id="expense-desc" placeholder="Description (e.g., Dinner)">
+            <input type="number" id="expense-amount" placeholder="Amount (e.g., 1200)" min="0">
+            <select id="expense-payer"><option value="">-- Paid By --</option></select>
+            <button onclick="recordExpense()">Record Expense</button>
+            
+            <div class="card" style="margin-top: 20px;">
+                <h4>Recent Expenses:</h4>
+                <ul id="expense-list" class="expense-list"></ul>
+            </div>
+        </section>
+
+        <section id="summary">
+            <h2>💰 Settlement Summary</h2>
+            <div class="card" id="balance-results">
+                <p>Data loading...</p>
+            </div>
+            
+            <button onclick="calculateBalances()" style="background-color: #007bff;">Calculate Settlement</button>
+            
+            <div style="margin-top: 20px;">
+                <h3>Who Owes Whom:</h3>
+                <ul id="settlement-summary" class="summary-list"></ul>
+            </div>
+        </section>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+{
+  "members": [
+    "Alice",
+    "Bob",
+    "Charlie"
+  ],
+  "expenses": [
+    {
+      "id": 1,
+      "desc": "Apartment Rent",
+      "amount": 3000,
+      "paidBy": "Alice",
+      "split": "equal"
+    },
+    {
+      "id": 2,
+      "desc": "Groceries",
+      "amount": 600,
+      "paidBy": "Bob",
+      "split": "equal"
+    }
+  ]
+}
